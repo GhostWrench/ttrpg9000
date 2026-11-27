@@ -1,7 +1,7 @@
 # TTRPG-9000
 
-![TTRPG-9000](img/StandardSet.png)
-![TTRPG-9000SR](img/ShadowrunSet.png)
+![TTRPG-9000](img/StandardSet2.JPG)
+![TTRPG-9000SR](img/ShadowrunSet2.JPG)
 
 The TTRPG-9000 is an open-hardware and open-source handheld electronic dicerolling computer for table top RPGs. It allows the user to select NdM to roll and shows the result of each individual roll as well as the total. Dice available are d2, d4, d6, d8, d10, d12, d20 and d100. A psuedo random number generator is seeded/updated via both the clock and user interactions with the board making for good randomness in the output. It runs off of a single 1.5V CR2302 battery and has a very good battery life (tested to 80+ hours and going). Due to requests from a lot of Shadowrun players there is a special Shadowrun software build option that adds a summary mode for hits and glitches as well as a boot mode (turn on the power while holding down an encoder) that makes it work just like the original version.
 
