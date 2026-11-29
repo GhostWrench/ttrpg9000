@@ -143,11 +143,14 @@ ISR (PCINT0_vect)
     EncoderSpin lspin = encoder_state_update(&enl, la, lb);
     EncoderSpin rspin = encoder_state_update(&enr, ra, rb);
 
+    // Left encoder spin check
     if (lspin == CCW_SPIN) {
         queue_push(ENL_CCW);
     } else if (lspin == CW_SPIN) {
         queue_push(ENL_CW);
-    } else if (rspin == CCW_SPIN) {
+    }
+    // Right encoder
+    if (rspin == CCW_SPIN) {
         queue_push(ENR_CCW);
     } else if (rspin == CW_SPIN) {
         queue_push(ENR_CW);

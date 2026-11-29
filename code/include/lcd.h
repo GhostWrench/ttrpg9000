@@ -11,7 +11,7 @@
 #ifndef TTRPG9000_LCD_H
 #define TTRPG9000_LCD_H
 
-#include <avr/io.h>
+#include <stdint.h>
 
 /**
  * @ingroup ttrpg9000_lcd
@@ -88,8 +88,8 @@ void lcd_write_text(const char *text);
  * @ingroup ttrpg9000_lcd
  * @brief Move the cursor to a given screen position.
  *
- * @param row Row number, 1 to 4.
- * @param col Column number, 0 to 19.
+ * @param row Row number, 0 to 3
+ * @param col Column number, 0 to 19
  */
 void lcd_goto(uint8_t row, uint8_t col);
 

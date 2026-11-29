@@ -42,7 +42,7 @@ void rand_add_entropy(void)
     static unsigned int byte_index = 0;
 
     // Mix in the value of the timer to a selected byte
-    prng_state ^= ((uint64_t)(TCNT0) << (8*byte_index));
+    prng_state ^= ((uint32_t)(TCNT0) << (8*byte_index));
     // It is unlikely but possible that the prng_state is set to 0 in this 
     // operation. This is a bad state because it means that the prng_state will 
     // be stuck at zero until more entropy is added, causing all 1's to be

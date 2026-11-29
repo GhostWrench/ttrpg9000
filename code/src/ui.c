@@ -154,7 +154,7 @@ static const PROGMEM char roll_phrases_shadowrun[UI_NUM_PHRASES][UI_MAX_PHRASE_L
  * @param num Pointer to the value to increment.
  * @param max Maximum value, incrementing past it wraps to 1.
  */
-void mod_add(uint8_t *num, uint8_t max)
+static void mod_add(uint8_t *num, uint8_t max)
 {
     (*num)++;
     if (*num > max) *num = 1;
@@ -167,7 +167,7 @@ void mod_add(uint8_t *num, uint8_t max)
  * @param num Pointer to the value to decrement.
  * @param max Maximum value, decrementing below 1 wraps to max.
  */
-void mod_sub(uint8_t *num, uint8_t max)
+static void mod_sub(uint8_t *num, uint8_t max)
 {
     (*num)--;
     if (*num < 1) *num = max;
@@ -181,7 +181,7 @@ void mod_sub(uint8_t *num, uint8_t max)
  * the dice type are changed with the left and right encoder
  * respectively.
  */
-void ui_dice(void)
+static void ui_dice(void)
 {
     screen = DICE_SCREEN;
     lcd_clear();
@@ -201,7 +201,7 @@ void ui_dice(void)
  * roll buffer with random values in the range 1 to the number of
  * sides of the selected dice.
  */
-void do_roll(void)
+static void do_roll(void)
 {
     // Handle the roll without interruption from the input ISRs
     cli();
@@ -253,7 +253,7 @@ void do_roll(void)
  * total, best, worst or (Shadowrun mode) hits and whether the roll
  * glitched (more than half of the dice showing 1).
  */
-void ui_roll(void)
+static void ui_roll(void)
 {
     screen = ROLL_SCREEN;
     lcd_clear();

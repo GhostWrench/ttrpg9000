@@ -14,7 +14,7 @@
  * A special build option adds a Shadowrun style game mode with a
  * summary that counts hits and glitches and restricts dice types to only d6
  *
- * A 64 bit pseudo random number generator is mixed with entropy from
+ * A 32 bit pseudo random number generator is mixed with entropy from
  * the system clock and from the user's interaction with the encoders
  * and pushbuttons.
  *

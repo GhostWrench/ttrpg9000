@@ -28,7 +28,7 @@ void rand_init(void);
  * 
  * @param max Maximum number to cap the random number generation at
  *
- * @return A pseudo random 32 bit value.
+ * @return A pseudo random number between 1 and @p max
  */
 uint8_t rand_range(uint8_t max);
 
